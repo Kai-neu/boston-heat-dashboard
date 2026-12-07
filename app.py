@@ -32,7 +32,7 @@ h1,h2,h3 {color:#18243a !important;letter-spacing:-.025em}
 
 @st.cache_data
 def load_data():
-    return gpd.read_file(BASE / 'data' / 'processed' / 'dashboard_master.geojson')
+    return gpd.read_file(BASE / 'dashboard_master.geojson')
 
 df = load_data()
 df['hex_id'] = df['hex_id'].astype(str)
